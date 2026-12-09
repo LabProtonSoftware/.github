@@ -33,6 +33,19 @@ LabProton supports the everyday work of clinical laboratory professionals, from 
 
 Explore the [complete feature guide](https://labproton.com/features.html), [software screenshot gallery](https://labproton.com/features.html#gallery) and [16 sample laboratory report PDFs](https://labproton.com/features.html#sample-reports), including hematology, clinical chemistry, lipid profiles, thyroid profiles, microbiology and specialized examinations. Sample reports contain fictional data and are not intended for clinical use.
 
+## Coming soon: multi-workstation LIMS and laboratory analyzer integration
+
+LabProton is actively developing two major expansions to its offline-first medical laboratory software. Both are planned for upcoming releases, subject to successful testing and qualification.
+
+| Upcoming capability | Development focus | Status |
+| --- | --- | --- |
+| Multi-workstation networking (LAN LIMS / LIS) | Connected reception, laboratory benches, result verification and reporting across multiple authorized Windows workstations on a local network. | In active development |
+| Laboratory instrument and analyzer integration | Electronic reception of results from compatible clinical laboratory analyzers, with ASTM and HL7 interfaces over supported serial (RS-232) and TCP/IP connections, and controlled sample/result matching and review. | In active development |
+
+These capabilities are intended to reduce repetitive manual result entry and support larger laboratory workflows while retaining local data control. Instrument compatibility, release dates and licensing details will be announced when confirmed. The current standalone product remains available independently of these upcoming enhancements.
+
+Follow [LabProton development updates](https://labproton.com/insights/category/inside-labproton/) and explore the [current software features](https://labproton.com/features.html).
+
 ## Why offline-first laboratory management?
 
 Independent diagnostic laboratories need to continue working even when internet connectivity is unreliable. LabProton's offline-first architecture keeps the core laboratory workflow and SQLite database on the workstation, with staff permissions and backup tools under the laboratory's control.
@@ -143,7 +156,7 @@ LabProton is a 32-bit Windows application requiring Microsoft .NET Framework 4.8
 
 ### Does LabProton support multiple workstations or automatic analyzer integration?
 
-The current standalone release supports individual staff accounts and permissions on one authorized workstation. Simultaneous multi-PC access, LAN database sharing and automated analyzer interfacing are not supported in this release. Results are entered manually. Refer to the [official software features](https://labproton.com/features.html) for current capabilities.
+The current standalone release supports individual staff accounts and permissions on one authorized workstation, with manual result entry. **Multi-workstation networking and automated laboratory analyzer integration are both under active development and expected in upcoming releases.** These enhancements are intended to enable shared laboratory workflows across connected PCs and electronic receipt of results from compatible instruments. Neither capability is available in the current standalone release; release timing and supported instrument models will be announced following testing and qualification. See the [official software features](https://labproton.com/features.html) and [LabProton development updates](https://labproton.com/insights/category/inside-labproton/).
 
 ### Who develops LabProton?
 
