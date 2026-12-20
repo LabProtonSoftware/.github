@@ -33,22 +33,22 @@ LabProton supports the everyday work of clinical laboratory professionals, from 
 
 Explore the [complete feature guide](https://labproton.com/features.html), [software screenshot gallery](https://labproton.com/features.html#gallery) and [16 sample laboratory report PDFs](https://labproton.com/features.html#sample-reports), including hematology, clinical chemistry, lipid profiles, thyroid profiles, microbiology and specialized examinations. Sample reports contain fictional data and are not intended for clinical use.
 
-## Coming soon: multi-workstation LIMS and laboratory analyzer integration
+## Version 1 includes multi-workstation networking and laboratory analyzer integration
 
-LabProton is actively developing two major expansions to its offline-first medical laboratory software. Both are planned for upcoming releases, subject to successful testing and qualification.
+LabProton's Version 1 feature set includes both **local-network multi-workstation operation** and **laboratory instrument integration**, alongside the standalone desktop workflows. These subsystems have been implemented as part of the Version 1 product scope.
 
-| Upcoming capability | Development focus | Status |
-| --- | --- | --- |
-| Multi-workstation networking (LAN LIMS / LIS) | Connected reception, laboratory benches, result verification and reporting across multiple authorized Windows workstations on a local network. | In active development |
-| Laboratory instrument and analyzer integration | Electronic reception of results from compatible clinical laboratory analyzers, with ASTM and HL7 interfaces over supported serial (RS-232) and TCP/IP connections, and controlled sample/result matching and review. | In active development |
+| Version 1 capability | What it provides |
+| --- | --- |
+| [Multi-workstation networking (LAN LIMS / LIS)](https://labproton.com/insights/articles/multi-workstation-networking-development/) | A Main PC running the laboratory Host service and up to four authorized workstations, sharing reception, laboratory work, results, reporting and administration over the local network. Local data remains under laboratory control. |
+| [Laboratory analyzer integration](https://labproton.com/insights/articles/laboratory-analyzer-integration-development/) | Electronic reception of results from compatible clinical analyzers, using supported HL7/ASTM communication over TCP/IP or RS-232, with durable capture, controlled acknowledgments, result interpretation and technician review. |
 
-These capabilities are intended to reduce repetitive manual result entry and support larger laboratory workflows while retaining local data control. Instrument compatibility, release dates and licensing details will be announced when confirmed. The current standalone product remains available independently of these upcoming enhancements.
+Instrument connectivity is **receive-oriented**, not analyzer worklist transmission or remote instrument control. Actual model and firmware compatibility depends on the communication profile and qualification evidence. The standalone application remains an option for laboratories using one PC.
 
-Follow [LabProton development updates](https://labproton.com/insights/category/inside-labproton/) and explore the [current software features](https://labproton.com/features.html).
+Explore the [full Version 1 feature guide](https://labproton.com/features.html), [Network article](https://labproton.com/insights/articles/multi-workstation-networking-development/) and [Instruments article](https://labproton.com/insights/articles/laboratory-analyzer-integration-development/).
 
 ## Why offline-first laboratory management?
 
-Independent diagnostic laboratories need to continue working even when internet connectivity is unreliable. LabProton's offline-first architecture keeps the core laboratory workflow and SQLite database on the workstation, with staff permissions and backup tools under the laboratory's control.
+Independent diagnostic laboratories need to continue working even when internet connectivity is unreliable. LabProton's offline-first architecture keeps core laboratory workflows and SQLite data on the laboratory's own computers. In standalone mode the application uses a local database; in Network mode, the Main PC's Host service owns the laboratory database and authorized workstations connect over the local network. Staff permissions and backup tools remain under the laboratory's control.
 
 An internet connection may still be needed for account management, activation, updates and optional online services. Local storage does not replace appropriate workstation security, access controls or a regular, securely stored backup routine.
 
@@ -120,7 +120,7 @@ LabProton publishes [10 free downloadable laboratory templates](https://labproto
 | [Quality control](https://labproton.com/insights/category/quality-control/) | [Levey–Jennings charts and Westgard rules](https://labproton.com/insights/articles/implementing-westgard-rules-qc/), [daily laboratory QC](https://labproton.com/insights/articles/daily-quality-control-bench-guide/), [precision and bias verification](https://labproton.com/insights/articles/precision-bias-verification-clinical-labs/), [EQA and proficiency testing](https://labproton.com/insights/articles/proficiency-testing-eqa-improvement/) |
 | [Practical laboratory guides](https://labproton.com/insights/category/guides/) | [Specimen accessioning and labeling](https://labproton.com/insights/articles/specimen-accessioning-labeling-guide/), [critical result notification](https://labproton.com/insights/articles/critical-values-reporting-workflows/), [hemolysis, icterus and lipemia](https://labproton.com/insights/articles/managing-hil-analytical-interference/), [specimen storage and retrieval](https://labproton.com/insights/articles/specimen-storage-retention-retrieval-guide/), [workflow bottlenecks](https://labproton.com/insights/articles/bench-workflow-bottlenecks-troubleshooting-guide/) |
 | [Laboratory technology](https://labproton.com/insights/category/technology/) | [Offline-first laboratory architecture](https://labproton.com/insights/articles/offline-first-architecture-diagnostic-labs/), [reliable lab computers, scanners and backups](https://labproton.com/insights/articles/reliable-lab-hardware-workstations-backups/), [software security and audit trails](https://labproton.com/insights/articles/lab-software-security-access-audit-trails/) |
-| [Inside LabProton](https://labproton.com/insights/category/inside-labproton/) | [Multi-workstation networking development](https://labproton.com/insights/articles/multi-workstation-networking-development/) — development information, not an available feature in the current standalone release. |
+| [Inside LabProton](https://labproton.com/insights/category/inside-labproton/) | [Multi-workstation networking](https://labproton.com/insights/articles/multi-workstation-networking-development/) and [laboratory analyzer integration](https://labproton.com/insights/articles/laboratory-analyzer-integration-development/) — official Version 1 architecture and integration announcements. |
 
 [Explore all Insights articles](https://labproton.com/insights/).
 
@@ -144,19 +144,19 @@ LIMS means Laboratory Information Management System; LIS means Laboratory Inform
 
 ### Is LabProton cloud-based?
 
-No. The current standalone product is an offline-first Windows desktop application with a local SQLite database. Core laboratory work does not depend on continuous internet access. See the [offline operation features](https://labproton.com/features.html#offline).
+No. LabProton is offline-first Windows software. Standalone mode stores laboratory data locally; Network mode connects authorized workstations to the Main PC's local Host service, without requiring cloud-hosted clinical data. Core laboratory work does not depend on continuous internet access. See the [offline operation features](https://labproton.com/features.html#offline).
 
 ### How much does LabProton cost?
 
-The official website lists a **$299 USD one-time lifetime software license for one authorized workstation**, including software updates and one year of support. Continued support may be renewed separately. Taxes may apply and online checkout activation is pending. See [current pricing](https://labproton.com/#pricing) and [license terms](https://labproton.com/terms.html).
+The official website lists a **$299 USD one-time lifetime standalone software license for one authorized workstation**, including software updates and one year of support. Continued support may be renewed separately. Taxes may apply. For current package and licensing details, see [pricing](https://labproton.com/#pricing) and [license terms](https://labproton.com/terms.html).
 
 ### What operating systems and languages does LabProton support?
 
-LabProton is a 32-bit Windows application requiring Microsoft .NET Framework 4.8. Published compatibility is Windows 7 SP1 through Windows 11; use a currently security-supported Windows version where possible and isolate legacy systems from untrusted networks. The application interface supports English, Arabic, Turkish, Spanish and French. See [technical specifications](https://labproton.com/features.html#specifications).
+LabProton is a 32-bit Windows application requiring Microsoft .NET Framework 4.8. Standalone compatibility covers Windows 7 SP1 through Windows 11; Network mode requires Windows 10 or later. Use a currently security-supported Windows version where possible and isolate legacy systems from untrusted networks. The application interface supports English, Arabic, Turkish, Spanish and French. See [technical specifications](https://labproton.com/features.html#specifications).
 
 ### Does LabProton support multiple workstations or automatic analyzer integration?
 
-The current standalone release supports individual staff accounts and permissions on one authorized workstation, with manual result entry. **Multi-workstation networking and automated laboratory analyzer integration are both under active development and expected in upcoming releases.** These enhancements are intended to enable shared laboratory workflows across connected PCs and electronic receipt of results from compatible instruments. Neither capability is available in the current standalone release; release timing and supported instrument models will be announced following testing and qualification. See the [official software features](https://labproton.com/features.html) and [LabProton development updates](https://labproton.com/insights/category/inside-labproton/).
+**Yes. Both are included in LabProton Version 1.** Multi-workstation mode connects a Main PC and authorized workstations over the laboratory's local network. Instruments integration receives data electronically from compatible analyzers through supported connection profiles and makes captured results available for technician review. Compatibility is device-specific; the receive-oriented integration does not imply bidirectional worklist transmission or remote instrument control. See [software features](https://labproton.com/features.html), [Network](https://labproton.com/insights/articles/multi-workstation-networking-development/) and [Instruments](https://labproton.com/insights/articles/laboratory-analyzer-integration-development/).
 
 ### Who develops LabProton?
 
